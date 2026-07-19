@@ -143,10 +143,7 @@ export default function Home() {
             <a key={id} className={activeSection === id ? "is-active" : ""} aria-current={activeSection === id ? "page" : undefined} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label}</a>
           ))}
         </nav>
-        <div className="header-actions" aria-label="Account and cart">
-          <button aria-label="Account"><span aria-hidden="true">♙</span></button>
-          <button aria-label="Shopping bag"><span aria-hidden="true">▢</span></button>
-        </div>
+        <span className="header-spacer" aria-hidden="true" />
         <button className="menu-toggle" type="button" aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen} aria-controls="primary-nav" onClick={() => setMenuOpen((open) => !open)}>
           <span /><span />
         </button>
@@ -184,7 +181,6 @@ export default function Home() {
               </div>
               <h3>{flavour.name}</h3>
               <p>{flavour.note}</p>
-              <button type="button" aria-label={`View ${flavour.name}`}><span aria-hidden="true">↓</span></button>
             </article>
           ))}
         </div>
